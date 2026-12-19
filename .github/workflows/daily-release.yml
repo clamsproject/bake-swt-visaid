@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "51 03 * * *"
 
+permissions:
+  contents: write
+  packages: write
+
 jobs:
   call-pypi-release:
     name: "🤙 Call bake-to-ghcr release workflow"
